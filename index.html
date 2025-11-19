@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duffy Style Scroll Page</title>
+  <link rel="stylesheet" href="style.css" />
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+
+</head>
+<body>
+  <!-- Loading Screen -->
+<div id="loader">
+  <div class="spinner">
+    <div class="circle red"></div>
+    <div class="circle yellow"></div>
+    <div class="circle blue"></div>
+    <div class="circle white"></div>
+  </div>
+
+  <div class="loading-lines">
+    <div class="line line1"></div>
+    <div class="line line2"></div>
+    <p>@jay-blu</p>
+  </div>
+</div>
+
+   <center><div class="mobile-wrapper">
+  <section class="hero" id="section1">
+    <div class="image-wrapper">
+      <img src="pixardoesdrills-20240714-0002.jpg"Main Image" class="hero-image1" />
+      <div class="fade-overlay"></div>
+     <div class="social-overlay">
+  <a href="https://www.instagram.com/jay_cripyyy/#" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+  <a href="https://x.com/vanchi_cage" target="_blank" class="snapchat"><i class="fa-brands fa-x-twitter"></i></a>
+  <a href="https://www.tiktok.com/@jjayblu" target="_blank" class="tiktok"><i class="fab fa-tiktok"></i></a>
+  <a href="http://www.youtube.com/@JJayblue" target="_blank" class="link"><i class="fa-brands fa-youtube"></i></a>
+</div>
+
+      <div class="info">
+        <h1 class="profile-img">jay-blu <i class="fas fa-check-circle verified"></i></h1>
+        <p>@jay_cripyyy</p>
+        <p class="followers">Visuals built for the culture</p>
+        <p class="tagline">Making moments look legendary🎞.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero second" id="section2">
+    <div class="image-wrapper">
+        <br/>
+         <br/>
+          <br/>
+      <img src="dg.jpg" class="hero-image" />
+      <div class="fade-overlay"></div>
+<p>Creative video editor crafting energetic visuals, dynamic cuts, and bold storytelling for artists who want their vision to hit harder</p>
+    <div class="social-overlay">
+  <a href="https://www.instagram.com/jay_cripyyy/#" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+  <a href="#" target="_blank" class="snapchat"><i class="fab fa-snapchat-ghost"></i></a>
+  <a href="https://www.tiktok.com/@jjayblu" target="_blank" class="tiktok"><i class="fab fa-tiktok"></i></a>
+  <a href="#" target="_blank" class="link"><i class="fa-brands fa-facebook"></i></a>
+</div>
+
+
+    </div>
+  </section>
+
+  <section class="hero gallery-section" id="section3">
+  <div class="gallery-wrapper">
+    <h2>Check Out Our Top YouTube Videos</h2>
+    <p class="gallery-description">Click on any image to watch our latest or most popular videos!</p>
+
+    <div class="gallery-grid">
+      <!-- Gallery Item 1 -->
+      <a href="https://youtu.be/ZngUYCSTEmM?si=2QvTDhflm0ImgF8Q" target="_blank" class="gallery-item">
+        <img src="ZZZ.jpg"Video 1">
+        <img src="2266.jpg" alt="YouTube Logo" class="youtube-logo">
+      </a>
+
+      <!-- Gallery Item 2 -->
+      <a href="https://youtu.be/vjd6yRjOgsQ?si=Wl0JCaADKn680Y7T" target="_blank" class="gallery-item">
+        <img src="maxresdefault.jpg"Video 2">
+        <img src="2266.jpg" alt="YouTube Logo" class="youtube-logo">
+      </a>
+
+      <!-- Gallery Item 3 -->
+      <a href="https://youtu.be/EFJIlIlgEII?si=vBk_9WdJLm8SFmlW" target="_blank" class="gallery-item">
+        <img src="maxresdefault (1).jpg"Video 3">
+        <img src="2266.jpg" alt="YouTube Logo" class="youtube-logo">
+      </a>
+    </div>
+  </div>
+</section>
+
+</div>
+</center>
+<script>
+  window.addEventListener("load", function () {
+    setTimeout(() => {
+      document.getElementById("loader").style.opacity = "0";
+      document.getElementById("loader").style.pointerEvents = "none";
+
+      setTimeout(() => {
+        document.getElementById("loader").style.display = "none";
+      }, 500);
+    }, 1200); 
+  });
+</script>
+
+  <script src="script.js"></script>
+</body>
+</html>
